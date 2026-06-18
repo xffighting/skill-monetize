@@ -1,0 +1,9 @@
+# 营销/传播物料留在本地，不公开
+promo/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

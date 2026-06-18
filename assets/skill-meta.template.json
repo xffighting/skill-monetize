@@ -1,0 +1,18 @@
+{
+  "skill": "your-skill-name",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "你的署名",
+      "github": "your-github",
+      "sponsor": "https://github.com/sponsors/your-github",
+      "share": 1.0
+    }
+  ],
+  "lineage": [],
+  "usage_signal": {
+    "mode": "github-metrics",
+    "phone_home": false
+  },
+  "_note": "share 为收益占比；creators + lineage 的 share 之和应为 1.0"
+}
